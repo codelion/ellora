@@ -1,9 +1,11 @@
-# 🎯 Ellora: Enhancing LLMs with LoRA
+# Ellora: LoRA Fine-Tuning Recipes for LLMs
 
 [![GitHub](https://img.shields.io/github/license/codelion/ellora)](https://github.com/codelion/ellora/blob/main/LICENSE)
 [![Models](https://img.shields.io/badge/🤗-Models-yellow)](https://huggingface.co/models?other=ellora)
 
-> **Ellora** (Enhancing LLMs with LoRA) is a collection of standardized, high-quality LoRA recipes for enhancing Large Language Model capabilities. Instead of building new frameworks, we focus on creating reproducible training methodologies that work with existing infrastructure.
+Ellora is a collection of open-source LoRA fine-tuning notebooks for large language models. Choose a recipe to recover accuracy after quantization, improve tool calling, or extend a model's context window. Each recipe describes the training method and links to a notebook you can run with existing tools.
+
+[Browse the recipes](#-recipe-collection) · [Open the quantization recovery notebook in Colab](https://colab.research.google.com/github/codelion/ellora/blob/main/Ellora_Recipe_1_Self_Distillation_For_Quantization_Recovery.ipynb) · [Browse published adapters](https://huggingface.co/models?other=ellora)
 
 ## 🌟 Philosophy
 
